@@ -102,3 +102,51 @@ classDiagram
     Jogador --> Partida
     RegistroRanking --> Partida
 ```
+
+## Relacionamento entre os módulos
+
+```mermaid
+classDiagram
+    direction LR
+    class desenhar_tabuleiro {
+        struct Partida *partida
+        char tabuleiro[][10]
+    }
+
+    class mover {
+        struct Partida *partida
+        int jogador_atual
+        char tabuleiro[][10]
+    }
+
+    class jogar {
+        struct Partida *partida
+        char tabuleiro[][10]
+        int jogador_atual
+    }
+
+    class inicio {
+        struct Partida *partida
+        struct Casa *casas
+        int qtd_casas_especiais
+    }
+
+    class continuar {
+        struct Partida *partida
+    }
+
+    class main {
+    }
+
+    inicio --> main
+    continuar --> main
+    jogar --> inicio
+    jogar --> continuar
+    mover --> jogar
+    desenhar_tabuleiro --> jogar
+
+```
+
+## Justificativa do algoritmo de ordenação utilizado no ranking
+
+O Bubble Sort foi utilizado por ser um algorítimo de ordenação simples de implementar e que pudesse utilizar de forma decrescente.
