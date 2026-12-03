@@ -12,7 +12,7 @@ vida
 
 X
 Armadilha: o jogador perde entre 15 e 30 pontos de vida.
-dano
+vida
 
 T
 Teleporte: o jogador é movido aleatoriamente para outra casa do tabuleiro.

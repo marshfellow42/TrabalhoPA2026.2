@@ -91,3 +91,6 @@ Thumbs.db
 # Environment / logs
 .env
 *.log
+
+ranking.txt
+save.txt
